@@ -1,0 +1,8 @@
+@charset "UTF-8" ;
+.footer{                /*class="footer"の要素スタイル指定*/
+    padding: 15px 10px; /*内余白を上下15px、左右10pxに*/
+}
+.copy{                  /*class="copy"の要素スタイル指定*/
+    text-align: center; /*文字を中央揃えに*/
+    font-size: 1.0rem;  /*文字サイズを1remに*/
+}
