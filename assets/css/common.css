@@ -8,6 +8,11 @@
     margin-bottom: 20px;/* 下部分の外余白を20pxに */
 }
 
+.heading02 span{
+    border-bottom: 3px solid #000;/* 下部分の罫線を3px、実線、黒色に */
+    padding-bottom: 4px;/* 下部分の余白を4pxに */
+}
+
 .lead{
     font-size: 14px;/* 文字サイズを14pxに */
     line-height: 2.0;/* 行の高さをフォントサイズの2.0倍に */
