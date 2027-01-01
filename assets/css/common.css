@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> fc661922a17e954cf9bf6ab8efd637b853b529d1
 @charset "UTF-8";
 .heading02{
     text-align: center; /*文字を中央揃えに*/
@@ -11,6 +15,24 @@
 .lead{
     font-size: 14px;/* 文字サイズを14pxに */
     line-height: 2.0;/* 行の高さをフォントサイズの2.0倍に */
+<<<<<<< HEAD
+=======
+=======
+@charset "UTF-8" ;
+.heading02{
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    font-family: "ヒラギノ明朝 ProN W3","Hiragino Mincho ProN","HG明朝E","ＭＳ Ｐ明朝","ＭＳ 明朝",serif;
+    margin-bottom: 20px;
+}
+
+.lead{
+    font-size: 14px;
+    line-height: 2.0;
+>>>>>>> 44110640585a2f221f5121ea33a4057ea17ba2ad
+>>>>>>> fc661922a17e954cf9bf6ab8efd637b853b529d1
 }
 
 .footer{                /*class="footer"の要素スタイル指定*/
