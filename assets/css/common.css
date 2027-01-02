@@ -1,10 +1,21 @@
 @charset "UTF-8";
 .header { /* セレクタでclass="header"の部分を指定 */
+    position: relative; /* 要素の配置を相対座標に指定 */
     width: 100%; /* 要素の幅を100% */
     height: 0; /* 要素の高さを0% */
     padding-bottom: 100%; /* 内余白の下部分を100% */
     background: url(../img/top/hero_top.jpg) no-repeat center center/cover;/* 背景画像を領域を埋めるように、中央配置 */
 }
+
+.logo {
+    width: 60px; /* 要素の幅を60pxに */
+    padding: 10px; /* 要素の余白を10pxに */
+    background: #fff; /* 背景色を白色に */
+    position: absolute; /* 要素の配置を絶対座標に指定 */
+    top: 0; /* 上半分を基準点から0の位置に */
+    left: 20px;
+}
+
 .heading02{
     text-align: center; /*文字を中央揃えに*/
     font-size: 16px; /* 文字サイズを16pxに */
